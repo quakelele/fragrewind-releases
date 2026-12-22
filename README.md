@@ -7,7 +7,7 @@
 <p align="center">A free CS2 highlight studio for Windows.<br>You decide how your clip looks, and you don't depend on anyone.</p>
 
 <p align="center">
-  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases/download/v0.4.1/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
 </p>
 
 <p align="center">

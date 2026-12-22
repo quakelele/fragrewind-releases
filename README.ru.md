@@ -7,7 +7,7 @@
 <p align="center">Бесплатная студия хайлайтов CS2 для Windows.<br>Вы сами решаете, как выглядит ваш ролик, и ни от кого не зависите.</p>
 
 <p align="center">
-  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Скачать для Windows" width="240"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases/download/v0.4.1/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Скачать для Windows" width="240"></a>
 </p>
 
 <p align="center">
