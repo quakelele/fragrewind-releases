@@ -58,11 +58,11 @@ While the queue records, the menu on the left shows its progress, for example `2
 
 In vertical video, CS2 cuts off nicknames in the killfeed. That's why FragRewind hides the game's killfeed and draws a full one after recording, with weapon icons from your CS2.
 
-### Camera tab · Premium
+### Camera tab
 
-- **Angle**: first person, reverse POV, GoPro on the shoulder, GoPro on the barrel, or your own HLAE XML camera path. You can record deaths from a GoPro camera.
-- **Flash reduction**: how much weaker flashbangs look.
-- **Merge selected clips into one MP4**: all moments in one file.
+- **Angle**: first person and Reverse POV are free. Reverse POV shows the kill through the victim's eyes. It works for moments; clutches and deaths are recorded in first person. GoPro on the shoulder, GoPro on the barrel and your own HLAE XML camera path are Premium. With Premium you can also record deaths from a GoPro camera.
+- **Flash reduction**: how much weaker flashbangs look (Premium).
+- **Merge selected clips into one MP4**: all moments in one file. The separate clips are saved next to it.
 
 ### HUD tab
 
@@ -74,6 +74,8 @@ Choose a plate:
 - **No HUD**: a clean video (Premium).
 
 The **Player avatar instead of the logo** checkbox puts the Steam avatar into the plate (Premium).
+
+The **Pressed keys (BETA)** checkbox shows the player's WASD, Shift, Ctrl, Space and E from the demo. A pressed key lights up orange. The keys are shown only with the player's own view.
 
 In clutches, "CT n : T m" plates and the bomb timer appear at the top.
 
@@ -95,11 +97,11 @@ For movie-making, open **Movie Maker**. There you can replace the player's nickn
 4. In **Audio**, turn on game sound and your microphone.
 5. Click **Start recording** or press **Ctrl+Shift+F9**. To stop, press them again.
 
-If you minimize the game or cover it with another window, that time is cut out of the recording. Recordings go into a subfolder named after the game. To open the folder, click **Open** in the **Output** section.
+If you minimize the game or cover it with another window, that time is cut out of the recording. Recordings go into a subfolder named after the game. To open the folder, click **Open folder** at the bottom of the page. FragRewind remembers your folders, FPS, bitrate and microphone.
 
-### Instant Replay · Premium
+### Instant Replay
 
-1. Turn on **Instant replay**. The block turns green.
+1. Turn on **Instant replay**. The block gets an orange frame. You can choose the clip length and the key there.
 2. Play as usual.
 3. After a good moment, press **F8**. The last seconds are saved as a clip in the "Replays" folder, and Instant Replay keeps running.
 
@@ -108,8 +110,10 @@ If you minimize the game or cover it with another window, that time is cut out o
 1. Open **Video editor** and add clips to **Media**. Recorded highlights get here with **Open in editor**.
 2. Select a clip and click **Add to timeline**.
 3. On the timeline, trim a clip by dragging its edges, split it with the scissors, or reorder clips.
-4. On the right, use the **Clip**, **Color** and **Audio** tabs to adjust framing, color and volume. **Trim edges** crops the frame with the mouse.
-5. Click **Export MP4** and choose a compression mode.
+4. To make a transition, drag a clip onto the one next to it. The longer they overlap, the longer the transition.
+5. To fade the video in or out, pull the white dot at the start or at the end of the timeline.
+6. On the right, use the **Clip**, **Color** and **Audio** tabs to adjust framing, color and volume. **Trim edges** crops the frame with the mouse.
+7. Click **Export MP4** and choose a compression mode.
 
 To come back to the edit later, click **Save**: the project is saved to a `.qhs` file.
 

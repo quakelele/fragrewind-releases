@@ -33,12 +33,15 @@ Open a CS2 demo, and FragRewind finds the player's best moments. CS2 on your PC 
 - turn on X-ray to see players through walls;
 - record vertical 9:16 video for Shorts and TikTok;
 - pick a HUD: round result or kill counter;
+- show the keys the player presses: WASD, Shift, Ctrl, Space and E;
+- see the kill through the victim's eyes with Reverse POV;
+- merge the selected clips into one MP4;
 - change the nickname in the killfeed and on the HUD plate;
 - record without a HUD or with your Steam avatar (Premium);
 - film your deaths from a GoPro camera on the shoulder or on the barrel (Premium);
 - reduce flashbangs (Premium).
 
-If you're new, three clicks and the built-in editor are enough to trim a clip. Movie makers get camera angles, HLAE passes, 4K and 2160 × 3840 vertical video.
+If you're new, three clicks and the built-in editor are enough to trim a clip. Movie makers get GoPro cameras, HLAE passes, 4K and 2160 × 3840 vertical video.
 
 The essentials are free. Premium adds movie-making tools and funds FragRewind's development (see [Free and Premium](#free-and-premium)).
 
@@ -50,7 +53,7 @@ Pick a player, and FragRewind lists their moments from 2K to ACE, with weapons a
 
 | Clutches and HUD choice | Deaths and camera angles |
 | --- | --- |
-| [<img src="media/demo-hud-en.webp" alt="Clutches mode and the HUD tab with plate variants" width="580">](media/demo-hud-en.webp) | [<img src="media/demo-deaths-en.webp" alt="Deaths mode and the Camera tab with GoPro angles" width="580">](media/demo-deaths-en.webp) |
+| [<img src="media/demo-hud-en.webp" alt="Clutches mode and the HUD tab: plates and pressed keys in a live preview" width="580">](media/demo-hud-en.webp) | [<img src="media/demo-deaths-en.webp" alt="Deaths mode and the Camera tab with GoPro angles" width="580">](media/demo-deaths-en.webp) |
 
 ### What the finished clip looks like
 
@@ -74,22 +77,22 @@ In the **Crosshair** tab, choose **Player's own** (the crosshair from the demo),
 
 ### Screen recording and Instant Replay
 
-Record a game window or a monitor with game sound and your microphone. **Ctrl+Shift+F9** starts and stops recording. Instant Replay keeps the last seconds in memory, and **F8** saves them as a clip. If you minimize the game or cover it with another window, that time is cut out of the recording.
+Record a game window or a monitor with game sound and your microphone. **Ctrl+Shift+F9** starts and stops recording. Instant Replay keeps the last seconds in memory, and **F8** saves them as a clip, free of charge. If your headphones or microphone disconnect, the recording goes on. If you minimize the game or cover it with another window, that time is cut out of the recording.
 
-<p align="center"><a href="media/screen-recorder-en.webp"><img src="media/screen-recorder-en.webp" alt="Screen recording page: source, quality, sound, Instant Replay and output folder" width="1000"></a></p>
+<p align="center"><a href="media/screen-recorder-en.webp"><img src="media/screen-recorder-en.webp" alt="Screen recording page with the game preview and Instant Replay turned on" width="1000"></a></p>
 
 > [!NOTE]
 > To record CS2, set the game's display mode to "Fullscreen Windowed". In regular fullscreen, the recording stops.
 
 ### Video editor
 
-Add clips to the timeline, trim and reorder them, adjust framing, color and sound, and export to MP4. To send recorded highlights to the editor, click **Open in editor**.
+Add clips to the timeline, trim and reorder them, adjust framing, color and sound, and export to MP4. Drag a clip onto the next one to get a smooth transition. Pull the white dot at the start or at the end of the timeline, and the video fades in from black or fades out. To send recorded highlights to the editor, click **Open in editor**.
 
-<p align="center"><a href="media/video-editor-en.webp"><img src="media/video-editor-en.webp" alt="Video editor: media, preview, clip settings and timeline" width="1000"></a></p>
+<p align="center"><a href="media/video-editor-en.webp"><img src="media/video-editor-en.webp" alt="Video editor: a transition between two clips on the timeline, both are visible in the preview" width="1000"></a></p>
 
 ### Movie Maker Studio · Premium
 
-For movie makers: camera angles, up to 300 FPS, your own killfeed nickname, HLAE passes (Alpha, Green Screen, depth, world, weapons) in EXR or MOV, and separate WAV audio.
+For movie makers: several camera angles in one recording, up to 300 FPS, your own killfeed nickname, HLAE passes (Alpha, Green Screen, depth, world, weapons) in EXR or MOV, and separate WAV audio.
 
 <p align="center"><a href="media/movie-maker-en.webp"><img src="media/movie-maker-en.webp" alt="Movie Maker Studio: highlights, camera, output formats, HLAE passes and killfeed editor" width="1000"></a></p>
 
@@ -115,7 +118,7 @@ For movie makers: camera angles, up to 300 FPS, your own killfeed nickname, HLAE
 
 ## Free and Premium
 
-**Everything a player needs is free.** You can find moments, set up the clip, record it, edit it and export MP4 without paying. Premium adds movie-making tools, and the money goes into FragRewind's development.
+**Everything a player needs is free.** You can find moments, set up the clip, record it, edit it and export MP4 without paying. Reverse POV, one MP4 from several clips and Instant Replay used to be Premium and are now free too. Premium adds movie-making tools, and the money goes into FragRewind's development.
 
 | Feature | Free | Premium |
 | :--- | :---: | :---: |
@@ -130,17 +133,21 @@ For movie makers: camera angles, up to 300 FPS, your own killfeed nickname, HLAE
 | Killfeed duration or hiding | ✅ | ✅ |
 | Your own nickname in the killfeed and the HUD plate | ✅ | ✅ |
 | HUD: Round result or Kill counter | ✅ | ✅ |
+| Pressed keys in the video (BETA) | ✅ | ✅ |
 | Clutch plates and bomb timer | ✅ | ✅ |
 | Crosshair: player's own, custom code or standard | ✅ | ✅ |
+| Camera: first person and Reverse POV | ✅ | ✅ |
+| Merging selected clips into one MP4 | ✅ | ✅ |
 | Screen recording of a window or monitor with sound and microphone | ✅ | ✅ |
-| Video editor: trim, framing, color, sound | ✅ | ✅ |
+| Instant Replay on F8 | ✅ | ✅ |
+| Video editor: trim, framing, color, sound, transitions, fades | ✅ | ✅ |
 | MP4 export | ✅ | ✅ |
 | Unlimited queue, whole folders | 🔒 | ✅ |
 | 4K and 2160 × 3840 | 🔒 | ✅ |
 | Recording without a HUD, Steam avatar in the HUD plate | 🔒 | ✅ |
-| Flashbang reduction, merging clips into one MP4 | 🔒 | ✅ |
-| Instant Replay on F8 | 🔒 | ✅ |
-| Movie Maker Studio: camera angles, up to 300 FPS, HLAE passes, WAV audio | 🔒 | ✅ |
+| GoPro cameras on the shoulder and barrel, HLAE camera path | 🔒 | ✅ |
+| Flashbang reduction | 🔒 | ✅ |
+| Movie Maker Studio: several angles at once, up to 300 FPS, HLAE passes, WAV audio | 🔒 | ✅ |
 
 <p align="center"><a href="https://t.me/quakelele"><img src="media/premium-en.webp" alt="Get Premium on Telegram" width="240"></a></p>
 
