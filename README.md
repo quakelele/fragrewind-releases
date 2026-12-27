@@ -10,6 +10,8 @@
   <a href="https://github.com/quakelele/fragrewind-releases/releases/download/v0.4.1/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
 </p>
 
+<p align="center">After installing, open <b>About → Check for updates</b> to get the latest version.</p>
+
 <p align="center">
   <a href="https://github.com/quakelele/fragrewind-releases/releases/latest"><img src="https://img.shields.io/github/v/release/quakelele/fragrewind-releases?label=Release&amp;color=FF8A24" alt="Latest release"></a>
   <a href="https://github.com/quakelele/fragrewind-releases/releases"><img src="https://img.shields.io/github/downloads/quakelele/fragrewind-releases/total?label=Downloads&amp;color=FF8A24" alt="GitHub release downloads"></a>
@@ -22,7 +24,7 @@
 <p align="center">Click <b>More info → Run anyway</b>.<br>FragRewind is not signed with a code signing certificate yet, so Windows does not recognize the publisher.<br>Download the installer only from this page.</p>
 </details>
 
-<p align="center"><img src="media/demo-moments-en.webp" alt="A Dust II demo is open: three moments of the player are found, recording settings on the right" width="1200"></p>
+<p align="center"><img src="media/demo-moments-en.webp" alt="An Inferno demo is open: five moments of the player are found, recording settings on the right" width="1200"></p>
 
 ## Your highlight, your rules
 
@@ -32,12 +34,14 @@ Open a CS2 demo, and FragRewind finds the player's best moments. CS2 on your PC 
 - hide the killfeed or keep it on screen as long as you need;
 - turn on X-ray to see players through walls;
 - record vertical 9:16 video for Shorts and TikTok;
-- pick a HUD: round result or kill counter;
+- show your nickname with an effect at the start, pick a score plate, or record a clean video without a HUD;
+- keep the player voices from the demo;
+- replace a long pause between kills with a camera flight or the enemy's view;
 - show the keys the player presses: WASD, Shift, Ctrl, Space and E;
-- see the kill through the victim's eyes with Reverse POV;
+- show the kills in first person, then through the victims' eyes with Reverse POV;
 - merge the selected clips into one MP4;
-- change the nickname in the killfeed and on the HUD plate;
-- record without a HUD or with your Steam avatar (Premium);
+- change the nickname in the killfeed, in the effect and on the HUD plate;
+- put your Steam avatar on the HUD plate (Premium);
 - film your deaths from a GoPro camera on the shoulder or on the barrel (Premium);
 - reduce flashbangs (Premium).
 
@@ -49,19 +53,32 @@ The essentials are free. Premium adds movie-making tools and funds FragRewind's 
 
 ### Highlights, clutches and deaths from a demo
 
+FragRewind finds your downloaded demos by itself: in the CS2 match folder and in Downloads. You can also drop a demo onto the page or open it from Explorer with **Open with**.
+
 Pick a player, and FragRewind lists their moments from 2K to ACE, with weapons and headshots. Filters keep only Deagle kills, one-taps or single kills. Switch to **Clutches** to record rounds where the player was left alone against the enemy team, or to **Deaths** to record how the player died. Each mode keeps its own selection, and **Record** captures everything you selected in one go.
 
-| Clutches and HUD choice | Deaths and camera angles |
+| Nickname effect and HUD | Two cameras in one clip |
 | --- | --- |
-| [<img src="media/demo-hud-en.webp" alt="Clutches mode and the HUD tab: plates and pressed keys in a live preview" width="580">](media/demo-hud-en.webp) | [<img src="media/demo-deaths-en.webp" alt="Deaths mode and the Camera tab with GoPro angles" width="580">](media/demo-deaths-en.webp) |
+| [<img src="media/demo-hud-en.webp" alt="The HUD tab: nickname effect, color, position and six animations" width="580">](media/demo-hud-en.webp) | [<img src="media/demo-camera-en.webp" alt="The Camera tab: First person and Reverse POV are both selected" width="580">](media/demo-camera-en.webp) |
 
 ### What the finished clip looks like
 
-| Kill HUD | Clutch | 9:16 with a full killfeed |
-| --- | --- | --- |
-| [<img src="media/result-kills.webp" alt="Clip frame: plate with the player's nickname and a 3K count" width="380">](media/result-kills.webp) | [<img src="media/result-clutch.webp" alt="Clutch frame: CT 3 : T 1 plate at the top" width="380">](media/result-clutch.webp) | [<img src="media/result-portrait.webp" alt="Vertical 9:16 frame: full killfeed and the Kill counter HUD" width="200">](media/result-portrait.webp) |
+| Nickname effect | Kill HUD | Clutch | 9:16 with a full killfeed |
+| --- | --- | --- | --- |
+| [<img src="media/result-nick.webp" alt="Clip frame: the player's nickname at the bottom left" width="300">](media/result-nick.webp) | [<img src="media/result-kills.webp" alt="Clip frame: plate with the player's nickname and a 3K count" width="300">](media/result-kills.webp) | [<img src="media/result-clutch.webp" alt="Clutch frame: CT 3 : T 1 plate at the top" width="300">](media/result-clutch.webp) | [<img src="media/result-portrait.webp" alt="Vertical 9:16 frame: full killfeed and the Kill counter HUD" width="160">](media/result-portrait.webp) |
 
 In vertical video, CS2 cuts off nicknames in the killfeed. FragRewind hides the game's killfeed and draws a full one after recording, with weapon icons from your CS2.
+
+### Pauses and voices
+
+If there is a long wait between two kills, choose what to show instead:
+
+- **Cut with transition**: the pause disappears; this is the default;
+- **Speed up** 2 or 4 times;
+- **Cinematic**: the camera flies past the player and the next victim;
+- **Enemy's eyes**: the last kill once more, through the victim's eyes.
+
+With the **Player voices** checkbox you can hear both teams talking, and the moment is played whole. Matchmaking demos have no voice chat, so the checkbox is unavailable there.
 
 ### Demo queue
 
@@ -118,7 +135,7 @@ For movie makers: several camera angles in one recording, up to 300 FPS, your ow
 
 ## Free and Premium
 
-**Everything a player needs is free.** You can find moments, set up the clip, record it, edit it and export MP4 without paying. Reverse POV, one MP4 from several clips and Instant Replay used to be Premium and are now free too. Premium adds movie-making tools, and the money goes into FragRewind's development.
+**Everything a player needs is free.** You can find moments, set up the clip, record it, edit it and export MP4 without paying. Reverse POV, one MP4 from several clips, Instant Replay and recording without a HUD used to be Premium and are now free too. Premium adds movie-making tools, and the money goes into FragRewind's development.
 
 | Feature | Free | Premium |
 | :--- | :---: | :---: |
@@ -131,12 +148,16 @@ For movie makers: several camera angles in one recording, up to 300 FPS, your ow
 | Vertical 1080 × 1920 with a full killfeed | ✅ | ✅ |
 | Maximum CS2 graphics | ✅ | ✅ |
 | Killfeed duration or hiding | ✅ | ✅ |
-| Your own nickname in the killfeed and the HUD plate | ✅ | ✅ |
+| Your own nickname in the killfeed, the effect and the HUD plate | ✅ | ✅ |
+| Nickname effect: 6 animations | ✅ | ✅ |
 | HUD: Round result or Kill counter | ✅ | ✅ |
+| Clean video without a HUD | ✅ | ✅ |
+| Player voices from the demo | ✅ | ✅ |
+| Pauses: cut, speed up, Cinematic or Enemy's eyes | ✅ | ✅ |
 | Pressed keys in the video (BETA) | ✅ | ✅ |
 | Clutch plates and bomb timer | ✅ | ✅ |
 | Crosshair: player's own, custom code or standard | ✅ | ✅ |
-| Camera: first person and Reverse POV | ✅ | ✅ |
+| Camera: first person, Reverse POV or both | ✅ | ✅ |
 | Merging selected clips into one MP4 | ✅ | ✅ |
 | Screen recording of a window or monitor with sound and microphone | ✅ | ✅ |
 | Instant Replay on F8 | ✅ | ✅ |
@@ -144,7 +165,7 @@ For movie makers: several camera angles in one recording, up to 300 FPS, your ow
 | MP4 export | ✅ | ✅ |
 | Unlimited queue, whole folders | 🔒 | ✅ |
 | 4K and 2160 × 3840 | 🔒 | ✅ |
-| Recording without a HUD, Steam avatar in the HUD plate | 🔒 | ✅ |
+| Steam avatar on the HUD plate | 🔒 | ✅ |
 | GoPro cameras on the shoulder and barrel, HLAE camera path | 🔒 | ✅ |
 | Flashbang reduction | 🔒 | ✅ |
 | Movie Maker Studio: several angles at once, up to 300 FPS, HLAE passes, WAV audio | 🔒 | ✅ |

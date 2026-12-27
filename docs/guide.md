@@ -14,12 +14,12 @@ This guide is for CS2 players who are opening FragRewind for the first time. You
 ### Before you begin
 
 - Counter-Strike 2 and Steam are installed, and you're signed in to Steam.
-- You have a `.dem` demo file. You can download CS2 match demos in the game's **Watch** tab, and FACEIT demos on the match page.
+- You have a `.dem` demo file. You can download CS2 match demos in the game's **Watch** tab, and FACEIT demos on the match page. You don't need to unpack a FACEIT `.dem.zst` file: FragRewind does it.
 - CS2 and FACEIT are closed. Exit FACEIT completely, including its anti-cheat. FragRewind starts CS2 with the `-insecure` option: in this mode VAC is off, and the game doesn't connect to VAC servers. After recording, start CS2 for play as usual, from Steam.
 
 ### Steps
 
-1. Open **Demo processing** and click **Open DEM**. You can also drop a `.dem` file onto the page.
+1. Open **Demo processing** and click **Open DEM**. You can also drop a `.dem` file onto the page or open it from Explorer with **Open with**. FragRewind finds demos in the CS2 match folder and in Downloads by itself and lists them on the empty page.
 2. Wait until "Demo analyzed" appears at the bottom.
 3. Pick a player in the field at the top. The field blinks until you open it.
 4. Choose a mode:
@@ -54,30 +54,32 @@ While the queue records, the menu on the left shows its progress, for example `2
 - **X-ray**: players are visible through walls.
 - **FOV**: the field of view.
 - **Killfeed**: how many seconds a killfeed line stays on screen. Clear the checkbox to record without a killfeed.
-- **Long pauses**: what to do with pauses between kills, for example cut them with a transition.
+- **Player voices**: you hear both teams talking, and the moment is played whole, without cutting pauses. If the demo has no voice chat, as in matchmaking, the checkbox is unavailable.
+- **Long pauses**: what to do with pauses between kills: cut them with a transition (the default), speed them up, show a camera flight (**Cinematic**) or the last kill through the victim's eyes (**Enemy's eyes**). Cinematic works in horizontal first-person video. The selected mode is described under the list.
 
 In vertical video, CS2 cuts off nicknames in the killfeed. That's why FragRewind hides the game's killfeed and draws a full one after recording, with weapon icons from your CS2.
 
 ### Camera tab
 
-- **Angle**: first person and Reverse POV are free. Reverse POV shows the kill through the victim's eyes. It works for moments; clutches and deaths are recorded in first person. GoPro on the shoulder, GoPro on the barrel and your own HLAE XML camera path are Premium. With Premium you can also record deaths from a GoPro camera.
+- **Angle**: first person and Reverse POV are free. Reverse POV shows the kill through the victim's eyes. Select both, and the same kills follow the moment through the enemies' eyes. Reverse POV alone works for moments, both angles together work for moments and clutches. Deaths are recorded in first person. GoPro on the shoulder, GoPro on the barrel and your own HLAE XML camera path are Premium. With Premium you can also record deaths from a GoPro camera.
 - **Flash reduction**: how much weaker flashbangs look (Premium).
 - **Merge selected clips into one MP4**: all moments in one file. The separate clips are saved next to it.
 
 ### HUD tab
 
-To use a new nickname, enter it in **Custom nickname**: it replaces the player's nickname in the killfeed and on the HUD plate. Leave it empty to keep the nickname from the demo.
+To use a new nickname, enter it in **Custom nickname**: it replaces the player's nickname in the killfeed, in the effect and on the HUD plate. Leave it empty to keep the nickname from the demo.
 
-Choose a plate:
-- **Round result**: the player's nickname and the result (1K–4K or ACE) at the start of the clip.
-- **Kill counter**: a cell lights up on every kill.
-- **No HUD**: a clean video (Premium).
+Choose what the video shows:
+- **Nickname effect**: the nickname appears at the start of the clip and disappears. Set its color, position, time on screen and one of six animations.
+- **HUD plate → Round result**: the player's nickname and the result (1K–4K or ACE) at the start of the clip.
+- **HUD plate → Kill counter**: a cell lights up on every kill.
+- **No HUD**: a clean video without the nickname, plates or bomb timer.
 
 The **Player avatar instead of the logo** checkbox puts the Steam avatar into the plate (Premium).
 
-The **Pressed keys (BETA)** checkbox shows the player's WASD, Shift, Ctrl, Space and E from the demo. A pressed key lights up orange. The keys are shown only with the player's own view.
+The **Pressed keys (BETA)** checkbox shows the player's WASD, Shift, Ctrl, Space and E from the demo. A pressed key lights up orange. The keys are shown only with the player's own view and not together with the nickname effect.
 
-In clutches, "CT n : T m" plates and the bomb timer appear at the top.
+With a HUD plate, in clutches "CT n : T m" plates and the bomb timer appear at the top.
 
 ### Crosshair tab
 
@@ -125,4 +127,5 @@ To come back to the edit later, click **Save**: the project is saved to a `.qhs`
 | The player isn't in the list | Check that this is the demo of the right match. In a queue, such a demo is marked "Player not in demo". |
 | CS2 screen recording stops right away | Set CS2 to "Fullscreen Windowed". |
 | You can't join a match after recording a demo | Close the CS2 window that FragRewind opened, and start the game from Steam. |
+| A window says "The recording stopped" | Click **Continue recording**. The finished videos are saved, only the missing ones are recorded. |
 | Something else | Write on [Telegram](https://t.me/quakelele) or open an [issue](https://github.com/quakelele/fragrewind-releases/issues). |
